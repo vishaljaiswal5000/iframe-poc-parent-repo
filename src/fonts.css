@@ -1,0 +1,109 @@
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-LightItalic.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-Italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-MediumItalic.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-SemiBoldItalic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ubuntu sans';
+  src: url('./assets/fonts/ubuntu-sans/UbuntuSans-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: play;
+  src:
+    url('./assets/fonts/play/Play-Regular.woff2') format('woff2'),
+    url('./assets/fonts/play/Play-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: play;
+  src:
+    url('./assets/fonts/play/Play-Bold.woff2') format('woff2'),
+    url('./assets/fonts/play/Play-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'play';
+}
